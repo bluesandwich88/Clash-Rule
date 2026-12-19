@@ -5,4 +5,6 @@
 # 全部直连
 
 payload:
-  - DOMAIN-SUFFIX,baidu.com
+  - DOMAIN-REGEX,^(play\.[a-z0-9\-]+\.com)$
+  - DOMAIN-SUFFIX,qdpengsen.com
+  - DOMAIN-SUFFIX,songzenet.com
