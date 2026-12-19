@@ -12,6 +12,13 @@ payload:
   - DOMAIN-SUFFIX,browserleaks.com
   - DOMAIN-SUFFIX,browserleaks.org
   - DOMAIN-SUFFIX,stream-link.org
+  - DOMAIN-SUFFIX,epg.pw
+  - DOMAIN-SUFFIX,yeslivetv.com
+  - DOMAIN-SUFFIX,welife6.com
+  - DOMAIN-SUFFIX,appsflyer.com
+  - DOMAIN-SUFFIX,loadbt.tk
+  - DOMAIN-SUFFIX,willfonk.com
+  - DOMAIN-SUFFIX,elementfx.com
   - DOMAIN-SUFFIX,snow-plus.net
   - DOMAIN-SUFFIX,edge-x.me
   - DOMAIN-SUFFIX,r3sub.com
@@ -47,7 +54,6 @@ payload:
   - DOMAIN-SUFFIX,sankuria.sbs
   - DOMAIN-SUFFIX,virtualshanghai.net
   - DOMAIN-SUFFIX,charandom.blog
-   
   - DOMAIN-KEYWORD,/hk/
   - DOMAIN-KEYWORD,telghub
   - DOMAIN-KEYWORD,emotn
@@ -62,19 +68,5 @@ payload:
   - DOMAIN-KEYWORD,ykkk
   - DOMAIN-KEYWORD,flightradar24
   - DOMAIN-KEYWORD,digit77
-# 直播需要
-  - DOMAIN-SUFFIX,aktv.space
-  - DOMAIN-SUFFIX,m16tv.cfd.space
-  - DOMAIN-SUFFIX,m16tv.cfd
-  - DOMAIN-SUFFIX,freetv.fun
-  - DOMAIN-SUFFIX,epg.pw
-  - DOMAIN-SUFFIX,mspace.cc
-  - DOMAIN-SUFFIX,yeslivetv.com
-  - DOMAIN-SUFFIX,welife6.com
-  - DOMAIN-SUFFIX,appsflyer.com
-  - DOMAIN-SUFFIX,loadbt.tk
-  - DOMAIN-SUFFIX,willfonk.com
-  - DOMAIN-SUFFIX,elementfx.com
-  - DOMAIN-KEYWORD,aktv
   - DOMAIN-KEYWORD,yeslivetv
   - DOMAIN-REGEX,^(edge\.[a-z0-9\-]+\.xyz)$
