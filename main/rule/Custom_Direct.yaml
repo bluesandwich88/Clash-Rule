@@ -8,3 +8,7 @@ payload:
   - DOMAIN-REGEX,^(play\.[a-z0-9\-]+\.com)$
   - DOMAIN-SUFFIX,qdpengsen.com
   - DOMAIN-SUFFIX,songzenet.com
+  - DOMAIN-SUFFIX,xixizb.com
+  - DOMAIN-SUFFIX,click
+  - DOMAIN-KEYWORD,88kanqiu
+  - DOMAIN-KEYWORD,88kq
